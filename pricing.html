@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+/* TOP BAR */
+.topbar{
+  background:#6f8f90;
+  color:white;
+  display:flex;
+  justify-content:space-around;
+  padding:10px;
+  font-size:13px;
+}
+
+/* NAV */
+.nav{
+  background:#1f6b6b;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 6%;
+}
+
+.logo h2{color:white;}
+.logo p{font-size:10px;color:#bfe4e4;}
+
+.menu{
+  display:flex;
+  list-style:none;
+}
+.menu li{margin:0 12px;}
+.menu a{
+  color:#cfeeee;
+  text-decoration:none;
+  font-size:14px;
+}
+
+.btn{
+  background:#1ec8a5;
+  color:white;
+  padding:10px 20px;
+  text-decoration:none;
+}
+
+/* HEADER */
+.header{
+  background:#6f8f90;
+  color:white;
+  text-align:center;
+  padding:40px 0;
+}
+.header h1{font-size:26px;}
+
+/* SECTION */
+.pricing-section{
+  background:#f4f6f6;
+  padding:60px 6%;
+}
+
+/* GRID */
+.pricing-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:25px;
+}
+
+/* CARD */
+.pricing-card{
+  background:white;
+  text-align:center;
+  padding:25px 20px;
+  border:1px solid #eee;
+  transition:0.3s;
+}
+
+.plan{
+  font-size:12px;
+  color:#777;
+  margin-bottom:10px;
+}
+
+.price{
+  font-size:32px;
+  color:#1ec8a5;
+  font-weight:bold;
+}
+
+.sub{
+  font-size:12px;
+  margin-bottom:15px;
+  color:#555;
+}
+
+/* FEATURES */
+.features{
+  list-style:none;
+  margin:15px 0;
+}
+
+.features li{
+  padding:8px 0;
+  font-size:13px;
+  border-bottom:1px solid #eee;
+}
+
+/* BUTTON */
+.start{
+  display:inline-block;
+  margin-top:15px;
+  padding:10px 20px;
+  border:1px solid #1ec8a5;
+  color:#1ec8a5;
+  text-decoration:none;
+  font-size:13px;
+}
+
+/* HOVER */
+.pricing-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+.footer{
+  background:#0c1f1f;
+  color:white;
+  text-align:center;
+  padding:18px;
+}
+
+/* RESPONSIVE */
+@media(max-width:1000px){
+  .pricing-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:600px){
+  .pricing-grid{
+    grid-template-columns:1fr;
+  }
+  .menu{display:none;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP -->
+<div class="topbar">
+  <div>Monday - Friday 9:00AM - 9:00PM</div>
+  <div>+91 7210288491</div>
+  <div>contact@email.com</div>
+</div>
+
+<!-- NAV -->
+<div class="nav">
+  <div class="logo">
+    <h2>E-LEARNING</h2>
+    <p>ONLINE EDUCATION & LEARNING</p>
+  </div>
+
+  <ul class="menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="course.html">Courses</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+  </ul>
+
+  <a href="#" class="btn">GET CERTIFICATE</a>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+  <h1>Pricing</h1>
+</div>
+
+<!-- PRICING -->
+<section class="pricing-section">
+
+<div class="pricing-grid">
+
+<!-- CARD -->
+<div class="pricing-card">
+  <div class="plan">BASIC PLAN</div>
+  <div class="price">Rs. 40K</div>
+  <div class="sub">MONTHLY</div>
+
+  <ul class="features">
+    <li>SEO Optimization</li>
+    <li>Web Development</li>
+    <li>Web Designing</li>
+    <li>Graphic Designing</li>
+    <li>Branding</li>
+  </ul>
+
+  <a href="#" class="start">GET STARTED</a>
+</div>
+
+<div class="pricing-card">
+  <div class="plan">BASIC PLAN</div>
+  <div class="price">Rs. 70K</div>
+  <div class="sub">BEGINNER PLAN</div>
+
+  <ul class="features">
+    <li>SEO Optimization</li>
+    <li>Web Development</li>
+    <li>Web Designing</li>
+    <li>Graphic Designing</li>
+    <li>Branding</li>
+  </ul>
+
+  <a href="#" class="start">GET STARTED</a>
+</div>
+
+<div class="pricing-card">
+  <div class="plan">BASIC PLAN</div>
+  <div class="price">Rs. 90K</div>
+  <div class="sub">PREMIUM PLAN</div>
+
+  <ul class="features">
+    <li>SEO Optimization</li>
+    <li>Web Development</li>
+    <li>Web Designing</li>
+    <li>Graphic Designing</li>
+    <li>Branding</li>
+  </ul>
+
+  <a href="#" class="start">GET STARTED</a>
+</div>
+
+<div class="pricing-card">
+  <div class="plan">BASIC PLAN</div>
+  <div class="price">Rs. 120K</div>
+  <div class="sub">ULTIMATE PLAN</div>
+
+  <ul class="features">
+    <li>SEO Optimization</li>
+    <li>Web Development</li>
+    <li>Web Designing</li>
+    <li>Graphic Designing</li>
+    <li>Branding</li>
+  </ul>
+
+  <a href="#" class="start">GET STARTED</a>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+  © 2026 E-Learning Website
+</div>
+
+</body>
+</html>

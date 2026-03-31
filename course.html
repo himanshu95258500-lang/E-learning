@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+/* TOP BAR */
+.topbar{
+  background:#6f8f90;
+  color:white;
+  display:flex;
+  justify-content:space-around;
+  padding:10px;
+  font-size:13px;
+}
+
+/* NAV */
+.nav{
+  background:#1f6b6b;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 6%;
+}
+
+.logo h2{color:white;}
+.logo p{font-size:10px;color:#bfe4e4;}
+
+.menu{
+  display:flex;
+  list-style:none;
+}
+.menu li{margin:0 12px;}
+.menu a{
+  color:#cfeeee;
+  text-decoration:none;
+  font-size:14px;
+}
+
+.btn{
+  background:#1ec8a5;
+  color:white;
+  padding:10px 20px;
+  text-decoration:none;
+}
+
+/* HEADER */
+.header{
+  background:#6f8f90;
+  color:white;
+  text-align:center;
+  padding:40px 0;
+}
+.header h1{font-size:26px;}
+
+/* SECTION */
+.section{
+  background:#f4f6f6;
+  padding:60px 6%;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+/* CARD */
+.card{
+  background:#fff;
+  border:1px solid #eee;
+  overflow:hidden;
+  transition:0.3s;
+}
+
+/* IMAGE */
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+/* CONTENT */
+.content{
+  padding:18px;
+}
+
+/* ICON */
+.icon{
+  width:40px;
+  height:40px;
+  background:#1ec8a5;
+  color:white;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:10px;
+}
+
+/* TITLE */
+.content h3{
+  font-size:15px;
+  margin-bottom:8px;
+}
+
+/* STARS */
+.stars{
+  color:#f4b400;
+  font-size:13px;
+  margin-bottom:5px;
+}
+
+/* META */
+.meta{
+  font-size:12px;
+  color:#777;
+  margin-bottom:8px;
+}
+
+/* PRICE */
+.price{
+  font-size:13px;
+  color:#1ec8a5;
+  margin-bottom:12px;
+}
+
+/* BUTTON */
+.enroll{
+  display:block;
+  text-align:center;
+  padding:10px;
+  background:#1ec8a5;
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+}
+
+/* HOVER */
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+.footer{
+  background:#0c1f1f;
+  color:white;
+  text-align:center;
+  padding:18px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:600px){
+  .grid{grid-template-columns:1fr;}
+  .menu{display:none;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP -->
+<div class="topbar">
+  <div>Monday - Friday 9:00AM - 9:00PM</div>
+  <div>+91 7210288491</div>
+  <div>contact@email.com</div>
+</div>
+
+<!-- NAV -->
+<div class="nav">
+  <div class="logo">
+    <h2>E-LEARNING</h2>
+    <p>ONLINE EDUCATION & LEARNING</p>
+  </div>
+
+  <ul class="menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="course.html">Courses</a></li>
+    <li><a href="team.html">Team</a></li>
+  </ul>
+
+  <a href="#" class="btn">GET CERTIFICATE</a>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+  <h1>Courses</h1>
+</div>
+
+<!-- COURSES -->
+<section class="section">
+
+<div class="grid">
+
+<!-- CARD -->
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7" alt="paste image here">
+  <div class="content">
+    <div class="icon">⚙️</div>
+    <h3>Introducing to Programming with WordPress</h3>
+    <div class="stars">★★★★★</div>
+    <div class="meta">54 Lectures • 10h</div>
+    <div class="price">Rs.105 All Course / Rs.15 per month</div>
+    <a href="#" class="enroll">ENROLL NOW</a>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="paste image here">
+  <div class="content">
+    <div class="icon">💻</div>
+    <h3>Basic Funda for Software Engineering</h3>
+    <div class="stars">★★★★★</div>
+    <div class="meta">40 Lectures • 8h</div>
+    <div class="price">Rs.105 All Course / Rs.15 per month</div>
+    <a href="#" class="enroll">ENROLL NOW</a>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="paste image here">
+  <div class="content">
+    <div class="icon">🎨</div>
+    <h3>Enhancing Adobe Photoshop CC 2022 Skills</h3>
+    <div class="stars">★★★★★</div>
+    <div class="meta">35 Lectures • 6h</div>
+    <div class="price">Rs.105 All Course / Rs.15 per month</div>
+    <a href="#" class="enroll">ENROLL NOW</a>
+  </div>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+  © 2026 E-Learning Website
+</div>
+
+</body>
+</html>

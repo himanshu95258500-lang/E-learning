@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+/* HEADER */
+.header{
+  background:#6f8f90;
+  color:white;
+  text-align:center;
+  padding:40px 0;
+}
+.header h1{
+  font-size:26px;
+}
+.header p{
+  font-size:13px;
+  margin-top:5px;
+}
+
+/* SECTION */
+.contact-section{
+  background:#f4f6f6;
+  padding:60px 6%;
+}
+
+/* GRID */
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+}
+
+/* MAP */
+.map{
+  width:100%;
+  height:450px;
+  background:#ddd;
+}
+
+/* RIGHT BOX */
+.contact-box{
+  background:white;
+  padding:25px;
+  border:1px solid #eee;
+}
+
+.contact-box h3{
+  margin-bottom:10px;
+}
+
+.contact-box p{
+  font-size:13px;
+  color:#666;
+  margin-bottom:20px;
+}
+
+/* INFO ROW */
+.info{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:15px;
+  font-size:12px;
+}
+
+.info div{
+  width:30%;
+}
+
+/* INPUTS */
+.input{
+  width:100%;
+  padding:12px;
+  margin-bottom:12px;
+  border:1px solid #ddd;
+  font-size:13px;
+}
+
+textarea.input{
+  height:120px;
+  resize:none;
+}
+
+/* BUTTON */
+.send-btn{
+  background:#1ec8a5;
+  color:white;
+  padding:10px 20px;
+  border:none;
+  font-size:13px;
+  cursor:pointer;
+}
+
+/* SOCIAL */
+.social{
+  margin-top:20px;
+  font-size:12px;
+}
+.social span{
+  margin-right:10px;
+  color:#1ec8a5;
+  cursor:pointer;
+}
+
+/* FOOTER */
+.footer{
+  background:#0c1f1f;
+  color:white;
+  text-align:center;
+  padding:18px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .contact-grid{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h1>Contact Us</h1>
+  <p>Home / Contact Us</p>
+</div>
+
+<!-- CONTACT -->
+<section class="contact-section">
+
+<div class="contact-grid">
+
+<!-- MAP -->
+<div class="map">
+  <!-- Replace with iframe if needed -->
+  <img src="https://maps.googleapis.com/maps/api/staticmap?center=Miami&zoom=10&size=600x450" alt="paste map here" style="width:100%;height:100%;object-fit:cover;">
+</div>
+
+<!-- FORM -->
+<div class="contact-box">
+
+  <h3>Contact Us</h3>
+  <p>We're open for any suggestion or just to have a chat</p>
+
+  <div class="info">
+    <div><strong>ADDRESS:</strong><br>F-450 Sangam Vihar Delhi</div>
+    <div><strong>EMAIL:</strong><br>satykumar@gmail.com</div>
+    <div><strong>PHONE:</strong><br>+91 7210288491</div>
+  </div>
+
+  <input type="text" class="input" placeholder="Name">
+  <input type="email" class="input" placeholder="Email">
+  <input type="text" class="input" placeholder="Subject">
+  <textarea class="input" placeholder="Create a Message Here"></textarea>
+
+  <button class="send-btn">SEND MESSAGE</button>
+
+  <div class="social">
+    Follow us here<br><br>
+    <span>FACEBOOK</span>
+    <span>TWITTER</span>
+    <span>INSTAGRAM</span>
+    <span>DRIBBBLE</span>
+  </div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+  © 2026 E-Learning Website
+</div>
+
+</body>
+</html>

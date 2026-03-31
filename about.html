@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+  background:#1f6b6b;
+  padding:14px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo h2{
+  color:#fff;
+  font-size:20px;
+  letter-spacing:1px;
+}
+.logo p{
+  font-size:10px;
+  color:#bfe4e4;
+}
+
+.menu{
+  display:flex;
+  list-style:none;
+}
+.menu li{
+  margin:0 14px;
+}
+.menu a{
+  color:#cfeeee;
+  text-decoration:none;
+  font-size:14px;
+  transition:0.3s;
+}
+.menu a:hover{
+  color:#ffffff;
+}
+
+.nav-btn{
+  background:#1ec8a5;
+  color:#fff;
+  padding:10px 22px;
+  font-size:13px;
+  text-decoration:none;
+}
+
+/* HERO */
+.hero-head{
+  background:#6f8f90;
+  text-align:center;
+  padding:45px 0;
+  color:#fff;
+}
+.hero-head h1{
+  font-size:26px;
+  font-weight:600;
+}
+
+/* ACHIEVEMENTS */
+.achievements{
+  padding:60px 6%;
+  text-align:center;
+  background:#f7f9f9;
+}
+
+.badge{
+  display:inline-block;
+  background:#1ec8a5;
+  color:#fff;
+  padding:7px 18px;
+  font-size:13px;
+  margin-bottom:10px;
+}
+
+.stars{
+  margin:8px 0;
+  font-size:18px;
+}
+
+.achievements h3{
+  font-size:16px;
+  font-weight:600;
+}
+
+.achievements p{
+  font-size:13px;
+  color:#777;
+  margin:10px auto 40px;
+  max-width:550px;
+}
+
+/* ICON SECTION */
+.icon-wrap{
+  display:flex;
+  justify-content:center;
+  gap:80px;
+}
+
+.icon-item{
+  text-align:center;
+  width:150px;
+}
+
+.circle{
+  width:75px;
+  height:75px;
+  border-radius:50%;
+  border:2px solid #1ec8a5;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:auto;
+  margin-bottom:15px;
+  font-size:22px;
+  color:#1ec8a5;
+}
+
+.icon-item h4{
+  font-size:14px;
+  margin-bottom:5px;
+}
+
+.icon-item p{
+  font-size:12px;
+  color:#888;
+}
+
+/* WHY SECTION */
+.why{
+  padding:70px 6%;
+  display:flex;
+  align-items:center;
+  gap:60px;
+}
+
+.why-left{
+  width:50%;
+}
+
+.why-left small{
+  color:#1ec8a5;
+  font-weight:600;
+}
+
+.why-left h2{
+  font-size:32px;
+  margin:12px 0 18px;
+  font-weight:700;
+}
+
+.why-left p{
+  font-size:14px;
+  color:#666;
+  line-height:1.6;
+  margin-bottom:18px;
+}
+
+.why-left ul{
+  list-style:none;
+  margin-bottom:25px;
+}
+
+.why-left ul li{
+  margin:8px 0;
+  font-size:14px;
+  color:#333;
+}
+
+.why-btn{
+  background:#1ec8a5;
+  color:#fff;
+  padding:10px 22px;
+  text-decoration:none;
+  font-size:13px;
+}
+
+.why-right{
+  width:50%;
+}
+
+.why-right img{
+  width:100%;
+  border-radius:2px;
+}
+
+/* FOOTER */
+.footer{
+  background:#0c1f1f;
+  color:#fff;
+  text-align:center;
+  padding:18px;
+  font-size:13px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .icon-wrap{
+    flex-direction:column;
+    gap:30px;
+  }
+
+  .why{
+    flex-direction:column;
+  }
+
+  .why-left,
+  .why-right{
+    width:100%;
+  }
+
+  .menu{
+    display:none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">
+    <h2>E-LEARNING</h2>
+    <p>ONLINE EDUCATION & LEARNING</p>
+  </div>
+
+  <ul class="menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="course.html">Courses</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+  </ul>
+
+  <a href="#" class="nav-btn">GET CERTIFICATE</a>
+</div>
+
+<!-- HERO -->
+<div class="hero-head">
+  <h1>About Us</h1>
+</div>
+
+<!-- ACHIEVEMENTS -->
+<section class="achievements">
+
+  <div class="badge">Our Achievements</div>
+  <div class="stars">★★★★★</div>
+
+  <h3>One of the Highest Rated Education Tutor</h3>
+  <p>Updated Learning Services</p>
+
+  <div class="icon-wrap">
+
+    <div class="icon-item">
+      <div class="circle">📄</div>
+      <h4>Certification</h4>
+      <p>Quality certification programs</p>
+    </div>
+
+    <div class="icon-item">
+      <div class="circle">🏆</div>
+      <h4>Awards</h4>
+      <p>Recognized achievements</p>
+    </div>
+
+    <div class="icon-item">
+      <div class="circle">🎓</div>
+      <h4>New Courses</h4>
+      <p>Latest course updates</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- WHY -->
+<section class="why">
+
+  <div class="why-left">
+    <small>We are Best</small>
+    <h2>Why Learning With Us?</h2>
+
+    <p>
+      Aenean vel quam elementum, ultrices ex sed, bibendum arcu. Donec a tortor ac dolor commodo commodo.
+    </p>
+
+    <ul>
+      <li>✔ All packages and activities are carefully priced</li>
+      <li>✔ Best price guarantee & hassle free</li>
+      <li>✔ We are an award winning agency</li>
+      <li>✔ Trusted by more than 80,000 customers</li>
+    </ul>
+
+    <a href="#" class="why-btn">READ MORE</a>
+  </div>
+
+  <div class="why-right">
+    <img src="https://images.unsplash.com/photo-1584697964190-a8b8c6a7c6c5" alt="image here">
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+  © 2026 E-Learning Website
+</div>
+
+</body>
+</html>

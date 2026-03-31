@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Learning</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #f4f7f7;
+    }
+
+    /* TOP BAR */
+    .topbar {
+      background: #5c7d7e;
+      color: white;
+      padding: 10px 5%;
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+    }
+
+    /* NAVBAR */
+    nav {
+      background: #2c6d6d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 5%;
+    }
+
+    nav h2 {
+      color: white;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00d4b1;
+    }
+
+    .btn {
+      background: #00d4b1;
+      padding: 10px 20px;
+      color: white;
+      text-decoration: none;
+    }
+
+    /* HERO */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px 5%;
+      background: #6d8f8f;
+      color: white;
+    }
+
+    .hero-text {
+      max-width: 50%;
+    }
+
+    .hero-text h1 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      margin-bottom: 20px;
+    }
+
+    .hero-buttons a {
+      margin-right: 10px;
+      padding: 10px 20px;
+      text-decoration: none;
+    }
+
+    .primary {
+      background: #00d4b1;
+      color: white;
+    }
+
+    .secondary {
+      background: white;
+      color: black;
+    }
+
+    .hero img {
+      width: 400px;
+      border-radius: 10px;
+    }
+
+    /* SECTION */
+    .section {
+      padding: 50px 5%;
+      text-align: center;
+    }
+
+    .section h2 {
+      margin-bottom: 30px;
+    }
+
+
+
+    /* RESPONSIVE */
+    @media(max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text {
+        max-width: 100%;
+      }
+
+      .hero img {
+        margin-top: 20px;
+        width: 100%;
+      }
+
+      nav ul {
+        display: none;
+      }
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    /* MAIN WRAPPER */
+    .learn-wrapper {
+      display: flex;
+      width: 100%;
+      height: 100vh;
+    }
+
+    /* IMAGE SIDE */
+    .learn-img-area {
+      width: 50%;
+    }
+
+    .learn-img-area img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* CONTENT SIDE */
+    .learn-content-area {
+      width: 50%;
+      background: #f3f6f6;
+      padding: 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .learn-tag {
+      color: #19c2a6;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .learn-title {
+      font-size: 34px;
+      margin: 15px 0 30px;
+      color: #222;
+      line-height: 1.3;
+    }
+
+    /* CARD BOX */
+    .learn-card {
+      display: flex;
+      background: #fff;
+      padding: 30px;
+      margin-bottom: 15px;
+      border: 1px solid #eee;
+      align-items: flex-start;
+    }
+
+    .learn-icon {
+      font-size: 22px;
+      color: #19c2a6;
+      margin-right: 15px;
+    }
+
+    .learn-text h4 {
+      font-size: 16px;
+      margin-bottom: 5px;
+    }
+
+    .learn-text p {
+      font-size: 13px;
+      color: #666;
+      line-height: 1.5;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:768px) {
+      .learn-wrapper {
+        flex-direction: column;
+      }
+
+      .learn-img-area,
+      .learn-content-area {
+        width: 100%;
+      }
+
+      .learn-content-area {
+        padding: 30px;
+      }
+    }
+
+    .main-content {
+      width: 100%;
+    }
+
+    /* FOOTER */
+    footer {
+      width: 100%;
+      background: #1f6b6b;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="topbar">
+    <span>Monday - Friday 9:00AM - 9:00PM</span>
+    <span>+91 7210288491</span>
+  </div>
+
+  <nav>
+    <h2>E-LEARNING</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="course.html">Courses</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="#" class="btn">Get Certificate</a>
+  </nav>
+  <div class="main-content">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Best Online Education Expertise</h1>
+        <p>Learn from anywhere with expert instructors and modern courses.</p>
+        <div class="hero-buttons">
+          <a href="about.html" class="primary">Get Started</a>
+          <a href="course.html" class="secondary">View Course</a>
+        </div>
+      </div>
+
+      <img src="https://images.unsplash.com/photo-1584697964190-a8b8c6a7c6c5" alt="place image there">
+    </section>
+
+    <section class="learn-wrapper">
+
+      <!-- LEFT IMAGE -->
+      <div class="learn-img-area">
+        <img src="https://images.unsplash.com/photo-1584697964190-a8b8c6a7c6c5" alt="place imgae">
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="learn-content-area">
+
+        <span class="learn-tag">LEARN ANYTHING</span>
+        <h1 class="learn-title">Benefits About Online Learning Expertise</h1>
+
+        <div class="learn-card">
+          <div class="learn-icon">📘</div>
+          <div class="learn-text">
+            <h4>Online Courses</h4>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.</p>
+          </div>
+        </div>
+
+        <div class="learn-card">
+          <div class="learn-icon">✳️</div>
+          <div class="learn-text">
+            <h4>Earn A Certificates</h4>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.</p>
+          </div>
+        </div>
+
+        <div class="learn-card">
+          <div class="learn-icon">➕</div>
+          <div class="learn-text">
+            <h4>Learn with Expert</h4>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+              blind texts.</p>
+          </div>
+        </div>
+
+      </div>
+
+  </div>
+  <footer>
+    <p>© 2026 E-Learning Website</p>
+  </footer>
+
+</body>
+
+</html>
